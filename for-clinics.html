@@ -57,4 +57,5 @@ const paint=i=>i.style.backgroundImage='url(img/glass-'+i.dataset.g+'.jpg?v=5)';
 async function show(k){document.querySelectorAll('.bg i').forEach(i=>{const on=i.dataset.g==k;if(on)paint(i);i.classList.toggle('on',on)});document.documentElement.dataset.t=k;document.querySelectorAll('.pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==k));$('#say').textContent=T[k][0];$('#open').textContent=T[k][1];$('#open').href=$('.wide').href=k+'.html';
 const w='img/screen-'+k+'-wide.jpg?v=7',p='img/screen-'+k+'-phone.jpg?v=7';if(W.getAttribute('src')==w)return;show.k=k;$('#stage').classList.add('swap');await Promise.all([w,p].map(s=>{const i=new Image;i.src=s;return i.decode().catch(()=>{})}).concat(new Promise(r=>setTimeout(r,200))));if(show.k!=k)return;W.src=w;P.src=p;$('#stage').classList.remove('swap')}
 $('.pick').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.p)};show('clinic');addEventListener('load',()=>document.querySelectorAll('.bg i').forEach(paint));
-</script></body></html>
+</script><script data-goatcounter="https://devadathanb.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
