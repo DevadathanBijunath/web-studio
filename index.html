@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Devadathan Web Studio | Websites for local businesses</title>
 <meta name="description" content="Websites and digital menus for local businesses. See examples and prices.">
-<meta property="og:title" content="Devadathan Web Studio"><meta property="og:description" content="Websites and digital menus for local businesses. See examples and prices."><meta property="og:image" content="https://devadathanbijunath.github.io/web-studio/img/screen-bakery-wide.jpg?v=5">
+<meta property="og:title" content="Devadathan Web Studio"><meta property="og:description" content="Websites and digital menus for local businesses. See examples and prices."><meta property="og:image" content="https://devadathanbijunath.github.io/web-studio/img/screen-bakery-wide.jpg?v=7">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
 <style>
@@ -13,15 +13,16 @@ body{color:var(--ink);font:400 19px/1.5 "Anek Latin",system-ui,sans-serif;-webki
 a{color:inherit;font-weight:500;text-underline-offset:4px}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 #top{padding:16px var(--pad) clamp(30px,3vw,48px);min-height:min(100svh,900px);display:flex;flex-direction:column}
 .bar{display:flex;align-items:center;gap:clamp(18px,2.4vw,34px);padding:10px 24px;border-radius:14px}.bar b{margin-right:auto;font-size:21px;font-weight:700;line-height:1.15}.bar a{text-decoration:none;padding:10px 0}.bar a:hover{text-decoration:underline}
-.fold{flex:1;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px clamp(30px,5vw,84px);align-items:center}
+.fold{flex:1;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(20px,2.4vw,36px);padding-top:clamp(20px,2.4vw,36px);align-items:stretch}.say1{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 h1,h2{font-stretch:112%;font-weight:700;letter-spacing:-.025em;text-wrap:balance}h1{font-size:clamp(38px,4.3vw,68px);line-height:1}h2{font-size:clamp(34px,3.8vw,56px);line-height:1.05}
 .lead{font-size:clamp(20px,1.6vw,24px);line-height:1.4;max-width:24em;margin:20px 0 30px}
 .pick{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--ink);width:max-content;max-width:100%}.pick button{border:0;background:none;color:inherit;font:600 18px/1 "Anek Latin",sans-serif;padding:13px 18px 14px;cursor:pointer;border-radius:8px 8px 0 0;transition:background-color .2s}.pick button:hover{background:#ffffff59}.pick [aria-pressed=true],.pick [aria-pressed=true]:hover{background:var(--ink);color:var(--pale)}
-.say1{padding:clamp(24px,3vw,44px)}.now{margin-top:22px;min-height:8em}.now p{max-width:25em;margin-bottom:18px}
+.say1{padding:clamp(24px,3vw,44px)}
 .go{display:inline-block;padding:15px 24px 16px;border-radius:8px;line-height:1;font-weight:600;text-decoration:none;background:var(--ink);color:#fff;transition:background-color .35s}.go:hover{text-decoration:underline}
-.stage{position:relative;padding-bottom:8%}.stage a{display:block}
-.wide{padding:12px}.wide img{border-radius:10px;display:block;width:100%;height:auto;aspect-ratio:1280/800;object-fit:cover}
-.ph{position:absolute;right:-2%;bottom:0;width:24%;padding:6px;border-radius:26px;background:var(--ink);transition:background-color .35s}.ph img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:20px}
+.stage{padding:clamp(14px,1.8vw,26px)}.stage .pick{width:100%;margin-bottom:18px}.stage .pick button{flex:1}
+.wide{display:block;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 22%,transparent),0 18px 36px -22px var(--ink)}.wide:before{content:"";display:block;height:24px;background:radial-gradient(circle,var(--ink) 3.5px,transparent 4px) 0 0/14px 24px repeat-x;width:42px;margin-left:11px;opacity:.35}.wide img{display:block;width:100%;height:auto;aspect-ratio:1040/700}
+.low{display:grid;grid-template-columns:minmax(0,1fr) 23%;gap:24px;align-items:end}.now{padding:20px 0 2px}.now p{max-width:24em;min-height:3em;margin-bottom:14px}
+.ph{position:relative;width:100%;max-width:150px;justify-self:end;margin:-150px 10px 0 0;padding:5px;border-radius:24px;background:var(--ink);box-shadow:0 18px 30px -14px var(--ink);transition:background-color .35s}.ph img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:19px}
 .stage img{transition:opacity .25s}.stage.swap img{opacity:0}
 section{margin:0 var(--pad) clamp(20px,2.4vw,36px);padding:clamp(28px,4.5vw,68px)}
 #prices>p{margin-top:12px;max-width:34em}
@@ -30,16 +31,16 @@ section{margin:0 var(--pad) clamp(20px,2.4vw,36px);padding:clamp(28px,4.5vw,68px
 #how{display:grid;grid-template-columns:1fr 1.2fr;gap:26px 80px}#how ol{padding:0;list-style:none;counter-reset:n}#how li{counter-increment:n;display:grid;grid-template-columns:2em 1fr;padding:15px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:22px;line-height:1.35}#how li:before{content:counter(n);font-weight:700}#how li:last-child{border:0}
 #about{background:color-mix(in srgb,var(--ink) 86%,transparent);border-color:#ffffff40;box-shadow:inset 0 1px 0 #ffffff59;color:#fff}#about h2{max-width:15em;color:var(--pale)}#about p{max-width:34em;margin:20px 0 26px;font-size:21px}.chips{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}#about .go{background:var(--pale);color:var(--ink)}#about :focus-visible{outline-color:#fff}
 footer{margin:0 var(--pad) 24px;padding:14px 24px;font-size:16px;border-radius:14px!important}footer a{font-weight:400}
-@media(max-width:900px){#top{min-height:0}.fold{grid-template-columns:minmax(0,1fr);padding-top:20px}:root{--pad:14px}.bar{padding:8px 18px}.bar b{font-size:19px;max-width:7em}.pick{width:100%}.pick button{flex:1;padding:13px 8px 14px}.now{min-height:0}.list div{grid-template-columns:minmax(0,1fr) auto;gap:6px 20px}.list p{grid-column:1/-1;grid-row:2}#how{grid-template-columns:1fr}.stage{margin-right:6px}.wide{padding:7px;border-radius:14px}.ph{width:29%;border-radius:17px;padding:4px}.ph img{border-radius:13px}}
+@media(max-width:900px){#top{min-height:0}.fold{grid-template-columns:minmax(0,1fr);padding-top:14px}.now p{min-height:4.5em}.low{grid-template-columns:minmax(0,1fr) 27%;gap:14px}.ph{margin:-64px 4px 0 0;padding:3px;border-radius:15px}.ph img{border-radius:12px}.say1{padding:28px 22px}:root{--pad:14px}.bar{padding:8px 18px}.bar b{font-size:19px;max-width:7em}.pick{width:100%}.pick button{flex:1;padding:13px 8px 14px}.list div{grid-template-columns:minmax(0,1fr) auto;gap:6px 20px}.list p{grid-column:1/-1;grid-row:2}#how{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .bg{position:fixed;inset:0;height:100lvh;z-index:-1;background:var(--pale)}.bg i{position:absolute;inset:0;background:center/cover;opacity:0;transition:opacity .6s}.bg .on{opacity:1}
 .glass{background:linear-gradient(135deg,#ffffffc4,#ffffff8f);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);border:1px solid #ffffffb8;border-radius:20px;box-shadow:inset 0 1px 0 #fff,0 24px 50px -28px color-mix(in srgb,var(--ink) 60%,transparent)}
 @media(prefers-reduced-transparency:reduce){.glass{background:#fff}}
 </style></head><body>
 <header id="top"><div class="bg" aria-hidden="true"><i data-g="bakery" class="on" style="background-image:url(img/glass-bakery.jpg?v=5)"></i><i data-g="cafe-menu"></i><i data-g="salon"></i><i data-g="tuition"></i></div><nav class="bar glass" aria-label="Main"><b>Devadathan Web Studio</b><a href="#prices">Prices</a><a href="#about">About</a></nav><div class="fold"><div class="say1 glass"><h1>Websites for local businesses</h1><p class="lead">Your photos, prices and opening hours in one place, with a button that opens WhatsApp.</p>
-<div class="pick" role="group" aria-label="Choose an example"><button aria-pressed="true" data-p="bakery">Bakery</button><button aria-pressed="false" data-p="cafe-menu">Café</button><button aria-pressed="false" data-p="salon">Salon</button><button aria-pressed="false" data-p="tuition">Tuition</button></div>
-<div class="now" aria-live="polite"><p id="say"></p><a class="go" id="open" href="bakery.html">Open the bakery site</a></div></div>
-<div class="stage" id="stage"><a class="wide glass" href="bakery.html" tabindex="-1" aria-hidden="true"><img src="img/screen-bakery-wide.jpg?v=5" alt="" width="1600" height="1000"></a><span class="ph" aria-hidden="true"><img src="img/screen-bakery-phone.jpg?v=5" alt="" width="780" height="1688"></span></div></div></header>
+<a class="go" href="#prices">See prices</a></div>
+<div class="stage glass" id="stage"><div class="pick" role="group" aria-label="Choose an example"><button aria-pressed="true" data-p="bakery">Bakery</button><button aria-pressed="false" data-p="cafe-menu">Café</button><button aria-pressed="false" data-p="salon">Salon</button><button aria-pressed="false" data-p="tuition">Tuition</button></div>
+<a class="wide" href="bakery.html" tabindex="-1" aria-hidden="true"><img src="img/screen-bakery-wide.jpg?v=7" alt="" width="1560" height="1050"></a><div class="low"><div class="now" aria-live="polite"><p id="say"></p><a class="go" id="open" href="bakery.html">Open the bakery site</a></div><span class="ph" aria-hidden="true"><img src="img/screen-bakery-phone.jpg?v=7" alt="" width="780" height="1688"></span></div></div></div></header>
 <main><section id="prices" class="glass"><h2>Prices</h2><p>You pay half to start, and the other half when you're happy with it. Then it goes live.</p>
 <div class="list"><div><h3>Starter website</h3><p>One page with your photos, prices, map, opening hours and WhatsApp button.</p><b>₹5,999</b></div>
 <div><h3>Standard website</h3><p>Up to five pages, with your full menu, services or courses and a photo gallery.</p><b>₹9,999</b></div>
@@ -54,6 +55,6 @@ const T={bakery:["Cakes and snacks with photos and prices. Customers tap Order t
 const $=s=>document.querySelector(s),W=$('.wide img'),P=$('.ph img');
 const paint=i=>i.style.backgroundImage='url(img/glass-'+i.dataset.g+'.jpg?v=5)';
 async function show(k){document.querySelectorAll('.bg i').forEach(i=>{const on=i.dataset.g==k;if(on)paint(i);i.classList.toggle('on',on)});document.documentElement.dataset.t=k;document.querySelectorAll('.pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==k));$('#say').textContent=T[k][0];$('#open').textContent=T[k][1];$('#open').href=$('.wide').href=k+'.html';
-const w='img/screen-'+k+'-wide.jpg?v=5',p='img/screen-'+k+'-phone.jpg?v=5';if(W.getAttribute('src')==w)return;show.k=k;$('#stage').classList.add('swap');await Promise.all([w,p].map(s=>{const i=new Image;i.src=s;return i.decode().catch(()=>{})}).concat(new Promise(r=>setTimeout(r,200))));if(show.k!=k)return;W.src=w;P.src=p;$('#stage').classList.remove('swap')}
+const w='img/screen-'+k+'-wide.jpg?v=7',p='img/screen-'+k+'-phone.jpg?v=7';if(W.getAttribute('src')==w)return;show.k=k;$('#stage').classList.add('swap');await Promise.all([w,p].map(s=>{const i=new Image;i.src=s;return i.decode().catch(()=>{})}).concat(new Promise(r=>setTimeout(r,200))));if(show.k!=k)return;W.src=w;P.src=p;$('#stage').classList.remove('swap')}
 $('.pick').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.p)};show('bakery');addEventListener('load',()=>document.querySelectorAll('.bg i').forEach(paint));
 </script></body></html>
