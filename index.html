@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devadathan Web Studio</title>
+<meta name="description" content="Websites and digital menus for local shops. Try the examples and see prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#a9dcf0;--ink:#10263b;--road:#2b3947;--white:#fff;--sign:#d6261c}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 18px/1.5 "Baloo Chettan 2","Segoe UI",sans-serif;color:var(--ink);background:var(--white)}
+a{color:inherit}:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
+.in{max-width:1080px;margin:auto;padding:0 20px}
+.top{background:var(--sky);overflow:hidden}
+.brand{padding-top:18px;font-weight:800;font-size:19px}
+h1{font-weight:800;font-size:clamp(42px,8.6vw,88px);line-height:.98;max-width:11em;margin:34px 0 14px;text-wrap:balance}
+.lead{font-size:20px;max-width:31em;margin-bottom:38px}
+.street{display:flex;align-items:flex-end;gap:10px;overflow-x:auto;padding:14px max(20px,calc((100vw - 1040px)/2)) 0;scroll-snap-type:x proximity;scrollbar-width:none}
+.shop{flex:0 0 200px;scroll-snap-align:center;text-decoration:none;display:flex;flex-direction:column;color:var(--ink);transition:transform .2s}
+.shop:hover{transform:translateY(-6px)}
+.board{background:var(--b);color:var(--t);text-align:center;font-weight:800;font-size:23px;line-height:1.05;padding:13px 8px 10px;border-radius:6px 6px 0 0}
+.awn{height:30px;background:repeating-linear-gradient(90deg,var(--b) 0 20px,#fff 20px 40px);border-radius:0 0 10px 10px;margin:0 -5px;position:relative;z-index:1}
+.front{background:var(--w);height:var(--h,190px);margin-top:-8px;display:grid;place-items:center;padding-top:14px}
+.front svg{width:112px;height:112px}
+.step{background:var(--ink);color:#fff;text-align:center;font-weight:600;font-size:17px;padding:9px 4px}
+.road{height:46px;background:var(--road) repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 78px) 0 21px/100% 4px no-repeat}
+section.p{padding:64px 0}
+h2{font-weight:800;font-size:clamp(32px,5vw,46px);line-height:1.05;margin-bottom:10px}
+.offer{background:#ffe04a;padding:16px 20px;font-weight:600;margin:20px 0 8px;border-radius:8px}
+table{width:100%;border-collapse:collapse}td{padding:18px 0;border-bottom:2px solid #10263b22;vertical-align:top}
+td b{font-size:22px;line-height:1.2;display:block}td:last-child{text-align:right;font-weight:800;font-size:24px;line-height:1.2;white-space:nowrap;padding-left:16px}
+td small{display:block;font-size:15px;font-weight:400}
+.how{background:var(--sky)}.how .in{display:grid;gap:36px}
+ol{padding-left:1.3em}ol li{padding:5px 0 5px 4px}ol li::marker{font-weight:800}
+.end{background:var(--sign);color:#fff}.end p{max-width:34em;font-size:20px}
+footer{padding:20px;text-align:center;font-size:15px}
+@media(min-width:760px){.how .in{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="top"><div class="in"><p class="brand">Devadathan Web Studio</p>
+<h1>Your shop, open on every phone</h1>
+<p class="lead">I make websites and digital menus for local shops. Tap a shop on this street to try one. They're examples with made-up names and prices.</p></div>
+<nav class="street" aria-label="Example websites">
+<a class="shop" href="bakery.html" style="--b:#8f1237;--t:#fff;--w:#dcebc8;--h:206px"><span class="board">Mazha Bakes</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 84h84" stroke="#8f1237" stroke-width="6" stroke-linecap="round"/><rect x="18" y="44" width="64" height="38" rx="5" fill="#5a2a1b"/><path d="M18 50q0-10 10-10h44q10 0 10 10v8q-5 9-11 0-5 9-11 0-5 9-10 0-5 9-10 0-6 9-11 0-6 9-11 0z" fill="#fff"/><circle cx="50" cy="33" r="8" fill="#d0103e"/><path d="M50 26q2-10 11-12" fill="none" stroke="#3b6b21" stroke-width="3"/></svg></span><span class="step">See the bakery</span></a>
+<a class="shop" href="cafe-menu.html" style="--b:#c8231c;--t:#ffc21a;--w:#ffc21a;--h:176px"><span class="board">Chaaya Junction</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M26 30h48l-6 58H32z" fill="#a8551f"/><path d="M26 30h48l-2 16H28z" fill="#fff7dd"/><path d="M26 30h48l-6 58H32z" fill="none" stroke="#1d1712" stroke-width="5" stroke-linejoin="round"/><path d="M42 21q-6-6 0-12M58 21q-6-6 0-12" fill="none" stroke="#1d1712" stroke-width="4" stroke-linecap="round"/></svg></span><span class="step">See the menu</span></a>
+<a class="shop" href="salon.html" style="--b:#3a1766;--t:#fff;--w:#cdb8ff;--h:222px"><span class="board">Mudi Salon</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#3a1766" stroke-width="6" stroke-linecap="round"><circle cx="30" cy="76" r="12"/><circle cx="70" cy="76" r="12"/><path d="M37 66 68 12M63 66 32 12"/></g><circle cx="50" cy="44" r="4" fill="#ff4b2e"/></svg></span><span class="step">See the salon</span></a>
+<a class="shop" href="tuition.html" style="--b:#1746c7;--t:#fff;--w:#fff;--h:184px"><span class="board">Padavu Tuition</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 26Q32 14 8 20v58q24-6 42 6 18-12 42-6V20Q68 14 50 26z" fill="#e7efff" stroke="#1746c7" stroke-width="5" stroke-linejoin="round"/><path d="M50 26v58M19 36q12-2 21 3M19 50q12-2 21 3M81 36q-12-2-21 3M81 50q-12-2-21 3" stroke="#1746c7" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span><span class="step">See the classes</span></a>
+<a class="shop" href="wedding-invitation.html" style="--b:#0b3b3c;--t:#ffd9e4;--w:#15595b;--h:198px"><span class="board">Wedding invitation</span><span class="awn"></span><span class="front"><svg viewBox="-90 -100 180 120" aria-hidden="true"><path d="M0 0C-62-6-74-34-78-50-48-50-20-34 0 0 20-34 48-50 78-50 74-34 62-6 0 0Z" fill="#d9558a"/><path d="M0 0C-44-20-52-54-50-76-24-64-6-36 0 0 6-36 24-64 50-76 52-54 44-20 0 0Z" fill="#f27ba5"/><path d="M0 0C-28-28-24-66 0-92 24-66 28-28 0 0Z" fill="#ffc3d6"/></svg></span><span class="step">Open the invitation</span></a>
+</nav><div class="road"></div></div>
+<main><section class="p"><div class="in"><h2>Prices</h2><p>Pay half to start and half when you're happy with it, before it goes live.</p>
+<p class="offer">Launch offer: the Starter website is ₹4,999 for my first 3 customers.</p>
+<table><tr><td><b>Starter website</b>One page with your photos, prices, map and WhatsApp button</td><td>₹5,999</td></tr>
+<tr><td><b>Standard website</b>Up to 5 pages, with your full menu, services or courses and a photo gallery</td><td>₹9,999</td></tr>
+<tr><td><b>QR menu</b>Customers scan a code at the table and see your dishes</td><td>₹1,499</td></tr>
+<tr><td><b>Invitation website</b>For weddings, birthdays and housewarmings</td><td><small>from</small>₹999</td></tr>
+<tr><td><b>Upkeep</b>Optional. Up to 4 small changes a month, such as prices, photos, hours or offers, plus a monthly check that everything works. Stop any time.</td><td>₹499<small>a month</small></td></tr></table>
+<p style="margin-top:16px">Your own web address, such as yourshop.in, is extra. You buy it in your name, so it always belongs to you.</p></div></section>
+<section class="p how"><div class="in"><div><h2>How it works</h2><ol><li>Pick the example you like.</li><li>Send me your photos, prices and opening hours.</li><li>I make your version and show it to you.</li><li>You ask for changes, then it goes live.</li></ol></div>
+<div><h2>What you send me</h2><ol><li>Five or more photos</li><li>Your price list or menu (a photo is fine)</li><li>Address and opening hours</li><li>The phone number customers should use</li></ol></div></div></section>
+<section class="p end"><div class="in"><h2>Want one for your shop?</h2><p>Reply to the message I sent you and tell me which example you like.</p></div></section></main>
+<footer>Devadathan Web Studio, Thiruvananthapuram</footer>
+</body></html>
