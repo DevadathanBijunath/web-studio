@@ -1,61 +1,61 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Devadathan Web Studio</title>
-<meta name="description" content="Websites and digital menus for local shops. Try the examples and see prices.">
+<title>Devadathan Web Studio | Websites for local businesses</title>
+<meta name="description" content="Websites and digital menus for local businesses. See examples and prices.">
+<meta property="og:title" content="Devadathan Web Studio"><meta property="og:description" content="Websites and digital menus for local businesses. See examples and prices."><meta property="og:image" content="https://devadathanbijunath.github.io/web-studio/img/screen-bakery-wide.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#a9dcf0;--ink:#10263b;--road:#2b3947;--white:#fff;--sign:#d6261c}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font:400 18px/1.5 "Baloo Chettan 2","Segoe UI",sans-serif;color:var(--ink);background:var(--white)}
-a{color:inherit}:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
-.in{max-width:1080px;margin:auto;padding:0 20px}
-.top{background:var(--sky);overflow:hidden}
-.brand{padding-top:18px;font-weight:800;font-size:19px}
-h1{font-weight:800;font-size:clamp(42px,8.6vw,88px);line-height:.98;max-width:11em;margin:34px 0 14px;text-wrap:balance}
-.lead{font-size:20px;max-width:31em;margin-bottom:38px}
-.street{display:flex;align-items:flex-end;gap:10px;overflow-x:auto;padding:14px max(20px,calc((100vw - 1040px)/2)) 0;scroll-snap-type:x proximity;scrollbar-width:none}
-.shop{flex:0 0 200px;scroll-snap-align:center;text-decoration:none;display:flex;flex-direction:column;color:var(--ink);transition:transform .2s}
-.shop:hover{transform:translateY(-6px)}
-.board{background:var(--b);color:var(--t);text-align:center;font-weight:800;font-size:23px;line-height:1.05;padding:13px 8px 10px;border-radius:6px 6px 0 0}
-.awn{height:30px;background:repeating-linear-gradient(90deg,var(--b) 0 20px,#fff 20px 40px);border-radius:0 0 10px 10px;margin:0 -5px;position:relative;z-index:1}
-.front{background:var(--w);height:var(--h,190px);margin-top:-8px;display:grid;place-items:center;padding-top:14px}
-.front svg{width:112px;height:112px}
-.step{background:var(--ink);color:#fff;text-align:center;font-weight:600;font-size:17px;padding:9px 4px}
-.road{height:46px;background:var(--road) repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 78px) 0 21px/100% 4px no-repeat}
-section.p{padding:64px 0}
-h2{font-weight:800;font-size:clamp(32px,5vw,46px);line-height:1.05;margin-bottom:10px}
-.offer{background:#ffe04a;padding:16px 20px;font-weight:600;margin:20px 0 8px;border-radius:8px}
-table{width:100%;border-collapse:collapse}td{padding:18px 0;border-bottom:2px solid #10263b22;vertical-align:top}
-td b{font-size:22px;line-height:1.2;display:block}td:last-child{text-align:right;font-weight:800;font-size:24px;line-height:1.2;white-space:nowrap;padding-left:16px}
-td small{display:block;font-size:15px;font-weight:400}
-.how{background:var(--sky)}.how .in{display:grid;gap:36px}
-ol{padding-left:1.3em}ol li{padding:5px 0 5px 4px}ol li::marker{font-weight:800}
-.end{background:var(--sign);color:#fff}.end p{max-width:34em;font-size:20px}
-footer{padding:20px;text-align:center;font-size:15px}
-@media(min-width:760px){.how .in{grid-template-columns:1fr 1fr}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+:root{--pad:clamp(22px,6vw,104px);--soft:#c3cbdb;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:#07080c}
+body{background:#07080c;color:#fff;font:400 18px/1.6 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;font-weight:500;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:3px}
+.bar{position:fixed;z-index:5;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:99px;background:#0d1018b8;-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:inset 0 0 0 1px #ffffff2b,inset 0 1px 0 #ffffff4d,0 10px 30px -12px #0006}
+.bar a{text-decoration:none;font-size:16px;line-height:1;padding:12px 18px;border-radius:99px;transition:background-color .15s}.bar a:hover{background:#ffffff24}
+header{min-height:min(100svh,920px);padding:112px var(--pad) 64px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px clamp(30px,5vw,90px);align-items:center;background:linear-gradient(67deg,transparent 58%,#a9c4f21a 72%,#a9c4f24d 79.7%,#f2f7ff 79.85%,transparent 80.05%),linear-gradient(67deg,transparent 14%,#26365c99 41.9%,transparent 42%),#07080c}
+h1{font-size:clamp(42px,5vw,78px);line-height:1.04;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+.lead{font-size:clamp(19px,1.5vw,22px);line-height:1.45;color:#dbe2f0;max-width:25em;margin:20px 0 30px}
+.pill{display:inline-flex;gap:2px;padding:5px;border-radius:99px;background:#0d1018b8;box-shadow:inset 0 0 0 1px #ffffff24,inset 0 1px 0 #ffffff38}
+.pill button{border:0;background:none;color:inherit;font:500 17px/1 inherit;font-family:inherit;border-radius:99px;padding:12px 18px;cursor:pointer;transition:background-color .2s,transform .16s var(--out)}.pill button:active{transform:scale(.97)}.pill [aria-pressed=true]{background:#fff;color:#0b0e18}
+.now{margin-top:24px;min-height:8.2em}.now p{color:var(--soft);max-width:26em;margin-bottom:16px}
+.chip{display:inline-block;padding:15px 24px;border-radius:99px;line-height:1;text-decoration:none;background:#ffffff1f;box-shadow:inset 0 0 0 1px #ffffff38,inset 0 1px 0 #ffffff66;transition:background-color .15s,transform .16s var(--out)}.chip:hover{background:#ffffff38}.chip:active{transform:scale(.97)}
+.stage{position:relative;padding:0 0 9% 0}.stage a{display:block}
+.wide{border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #ffffff3d,0 50px 90px -30px #000;background:#1b202c;padding-top:26px;position:relative}.wide:before{content:"";position:absolute;top:9px;left:13px;width:8px;height:8px;border-radius:50%;background:#ffffff40;box-shadow:15px 0 #ffffff40,30px 0 #ffffff40}
+.wide img{display:block;width:100%;height:auto;aspect-ratio:1280/800;object-fit:cover}
+.ph{position:absolute;right:-2%;bottom:0;width:24%;padding:5px;border-radius:26px;background:linear-gradient(150deg,#a9b0c0,#353b4a 30%,#1f2430 62%,#747c90);box-shadow:inset 0 0 0 1px #ffffff4d,0 30px 60px -18px #000}.ph img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:21px}
+.stage img{transition:opacity .25s}.stage.swap img{opacity:0}
+section{padding:clamp(72px,8vw,120px) var(--pad)}
+h2{font-size:clamp(34px,4.2vw,60px);line-height:1.08;font-weight:600;letter-spacing:-.03em;text-wrap:balance}
+#prices{background:linear-gradient(#07080c,#0b0f1a 40%,#07080c)}#prices>p{color:var(--soft);margin-top:14px;max-width:36em}
+.list{margin-top:38px;border-top:1px solid #ffffff26}.list div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 150px;gap:6px 40px;padding:24px 0;border-bottom:1px solid #ffffff26;align-items:baseline}.list h3{font-size:22px;font-weight:600;line-height:1.3}.list p{color:var(--soft)}.list b{font-size:22px;font-weight:600;white-space:nowrap;text-align:right}.list small{font-size:16px;font-weight:400;color:var(--soft)}
+.note{margin-top:22px}
+#how{display:grid;grid-template-columns:1fr 1.2fr;gap:30px 80px;padding-top:0}#how ol{padding:0;list-style:none;counter-reset:n}#how li{counter-increment:n;display:grid;grid-template-columns:2em 1fr;padding:16px 0;border-bottom:1px solid #ffffff26;font-size:20px;line-height:1.45}#how li:before{content:counter(n);color:#8b95ad}#how li:last-child{border:0}
+#about{background:linear-gradient(67deg,transparent 52%,#a9c4f21a 70%,#a9c4f24d 77.7%,#f2f7ff 77.85%,transparent 78.1%),linear-gradient(67deg,transparent 12%,#26365c99 39.9%,transparent 40%),#07080c;border-top:1px solid #ffffff1a}
+#about h2{max-width:15em}#about p{color:#dbe2f0;max-width:34em;margin:22px 0 28px}.chips{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:18px var(--pad);font-size:14px;color:#8b95ad}footer a{font-weight:400}
+@media(max-width:900px){header{grid-template-columns:minmax(0,1fr);padding-top:96px;min-height:0;background:linear-gradient(67deg,transparent 60%,#a9c4f21a 78%,#a9c4f240 88.6%,#f2f7ff 89%,transparent 89.4%) 0 0/100% 620px no-repeat,linear-gradient(67deg,transparent 8%,#26365c99 43.8%,transparent 44%) 0 0/100% 620px no-repeat,#07080c}.lead{margin-bottom:24px}.pill button{padding:12px 14px;font-size:16px}.now{min-height:0}
+.list div{grid-template-columns:minmax(0,1fr) auto;gap:6px 20px}.list p{grid-column:1/-1;grid-row:2}#how{grid-template-columns:1fr}.stage{margin-right:6px}.ph{width:29%;border-radius:18px;padding:3px}.ph img{border-radius:15px}
+#about{background:linear-gradient(67deg,transparent 8%,#26365c99 43.8%,transparent 44%),#07080c}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head><body>
-<div class="top"><div class="in"><p class="brand">Devadathan Web Studio</p>
-<h1>Your shop, open on every phone</h1>
-<p class="lead">I make websites and digital menus for local shops. Tap a shop on this street to try one. They're examples with made-up names and prices.</p></div>
-<nav class="street" aria-label="Example websites">
-<a class="shop" href="bakery.html" style="--b:#8f1237;--t:#fff;--w:#dcebc8;--h:206px"><span class="board">Mazha Bakes</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 84h84" stroke="#8f1237" stroke-width="6" stroke-linecap="round"/><rect x="18" y="44" width="64" height="38" rx="5" fill="#5a2a1b"/><path d="M18 50q0-10 10-10h44q10 0 10 10v8q-5 9-11 0-5 9-11 0-5 9-10 0-5 9-10 0-6 9-11 0-6 9-11 0z" fill="#fff"/><circle cx="50" cy="33" r="8" fill="#d0103e"/><path d="M50 26q2-10 11-12" fill="none" stroke="#3b6b21" stroke-width="3"/></svg></span><span class="step">See the bakery</span></a>
-<a class="shop" href="cafe-menu.html" style="--b:#c8231c;--t:#ffc21a;--w:#ffc21a;--h:176px"><span class="board">Chaaya Junction</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M26 30h48l-6 58H32z" fill="#a8551f"/><path d="M26 30h48l-2 16H28z" fill="#fff7dd"/><path d="M26 30h48l-6 58H32z" fill="none" stroke="#1d1712" stroke-width="5" stroke-linejoin="round"/><path d="M42 21q-6-6 0-12M58 21q-6-6 0-12" fill="none" stroke="#1d1712" stroke-width="4" stroke-linecap="round"/></svg></span><span class="step">See the menu</span></a>
-<a class="shop" href="salon.html" style="--b:#3a1766;--t:#fff;--w:#cdb8ff;--h:222px"><span class="board">Mudi Salon</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#3a1766" stroke-width="6" stroke-linecap="round"><circle cx="30" cy="76" r="12"/><circle cx="70" cy="76" r="12"/><path d="M37 66 68 12M63 66 32 12"/></g><circle cx="50" cy="44" r="4" fill="#ff4b2e"/></svg></span><span class="step">See the salon</span></a>
-<a class="shop" href="tuition.html" style="--b:#1746c7;--t:#fff;--w:#fff;--h:184px"><span class="board">Padavu Tuition</span><span class="awn"></span><span class="front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 26Q32 14 8 20v58q24-6 42 6 18-12 42-6V20Q68 14 50 26z" fill="#e7efff" stroke="#1746c7" stroke-width="5" stroke-linejoin="round"/><path d="M50 26v58M19 36q12-2 21 3M19 50q12-2 21 3M81 36q-12-2-21 3M81 50q-12-2-21 3" stroke="#1746c7" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span><span class="step">See the classes</span></a>
-<a class="shop" href="wedding-invitation.html" style="--b:#0b3b3c;--t:#ffd9e4;--w:#15595b;--h:198px"><span class="board">Wedding invitation</span><span class="awn"></span><span class="front"><svg viewBox="-90 -100 180 120" aria-hidden="true"><path d="M0 0C-62-6-74-34-78-50-48-50-20-34 0 0 20-34 48-50 78-50 74-34 62-6 0 0Z" fill="#d9558a"/><path d="M0 0C-44-20-52-54-50-76-24-64-6-36 0 0 6-36 24-64 50-76 52-54 44-20 0 0Z" fill="#f27ba5"/><path d="M0 0C-28-28-24-66 0-92 24-66 28-28 0 0Z" fill="#ffc3d6"/></svg></span><span class="step">Open the invitation</span></a>
-</nav><div class="road"></div></div>
-<main><section class="p"><div class="in"><h2>Prices</h2><p>Pay half to start and half when you're happy with it, before it goes live.</p>
-<p class="offer">Launch offer: the Starter website is ₹4,999 for my first 3 customers.</p>
-<table><tr><td><b>Starter website</b>One page with your photos, prices, map and WhatsApp button</td><td>₹5,999</td></tr>
-<tr><td><b>Standard website</b>Up to 5 pages, with your full menu, services or courses and a photo gallery</td><td>₹9,999</td></tr>
-<tr><td><b>QR menu</b>Customers scan a code at the table and see your dishes</td><td>₹1,499</td></tr>
-<tr><td><b>Invitation website</b>For weddings, birthdays and housewarmings</td><td><small>from</small>₹999</td></tr>
-<tr><td><b>Upkeep</b>Optional. Up to 4 small changes a month, such as prices, photos, hours or offers, plus a monthly check that everything works. Stop any time.</td><td>₹499<small>a month</small></td></tr></table>
-<p style="margin-top:16px">Your own web address, such as yourshop.in, is extra. You buy it in your name, so it always belongs to you.</p></div></section>
-<section class="p how"><div class="in"><div><h2>How it works</h2><ol><li>Pick the example you like.</li><li>Send me your photos, prices and opening hours.</li><li>I make your version and show it to you.</li><li>You ask for changes, then it goes live.</li></ol></div>
-<div><h2>What you send me</h2><ol><li>Five or more photos</li><li>Your price list or menu (a photo is fine)</li><li>Address and opening hours</li><li>The phone number customers should use</li></ol></div></div></section>
-<section class="p end"><div class="in"><h2>Want one for your shop?</h2><p>Reply to the message I sent you and tell me which example you like.</p></div></section></main>
-<footer>Devadathan Web Studio, Thiruvananthapuram</footer>
-</body></html>
+<nav class="bar" aria-label="Main"><a href="#top">Examples</a><a href="#prices">Prices</a><a href="#about">About</a></nav>
+<header id="top"><div><h1>Websites for local businesses</h1><p class="lead">Your photos, prices and opening hours in one place, with a button that opens WhatsApp.</p>
+<div class="pill" role="group" aria-label="Choose an example"><button aria-pressed="true" data-p="bakery">Bakery</button><button aria-pressed="false" data-p="cafe-menu">Café</button><button aria-pressed="false" data-p="salon">Salon</button><button aria-pressed="false" data-p="tuition">Tuition</button></div>
+<div class="now" aria-live="polite"><p id="say"></p><a class="chip" id="open" href="bakery.html">Open the bakery site</a></div></div>
+<div class="stage" id="stage"><a class="wide" href="bakery.html" tabindex="-1" aria-hidden="true"><img src="img/screen-bakery-wide.jpg" alt="" width="1600" height="1000"></a><span class="ph" aria-hidden="true"><img src="img/screen-bakery-phone.jpg" alt="" width="780" height="1688"></span></div></header>
+<main><section id="prices"><h2>Prices</h2><p>You pay half to start, and the other half when you're happy with it. Then it goes live.</p>
+<div class="list"><div><h3>Starter website</h3><p>One page with your photos, prices, map, opening hours and WhatsApp button.</p><b>₹5,999</b></div>
+<div><h3>Standard website</h3><p>Up to five pages, with your full menu, services or courses and a photo gallery.</p><b>₹9,999</b></div>
+<div><h3>QR menu</h3><p>Customers scan a code at the table to see your menu. You can change prices without printing again.</p><b>₹1,499</b></div>
+<div><h3>Upkeep</h3><p>Optional. Up to four small changes a month, such as prices, photos or hours. Stop any time.</p><b>₹499 <small>a month</small></b></div></div>
+<p class="note">My first three customers get the Starter website for ₹4,999. A web address such as yourshop.in costs extra, and you buy it in your own name.</p></section>
+<section id="how"><h2>How it works</h2><ol><li>You choose the example closest to what you want.</li><li>You send your photos, prices and opening hours.</li><li>I build your site and show it to you.</li><li>You ask for changes, then it goes live.</li></ol></section>
+<section id="about"><h2>I'm Devadathan, a student developer from India.</h2><p>I've been building websites since I was 13. I also make apps, including Ofika, a simple office app, and RepVerse, a fitness game. To get a site for your business, reply to the message I sent you.</p><div class="chips"><a class="chip" href="https://devadathanbijunath.github.io/">See my other work</a><a class="chip" href="#top">Back to the examples</a></div></section></main>
+<footer>The example businesses are made up. Photos from <a href="https://unsplash.com/license">Unsplash</a>.</footer>
+<script>
+const T={bakery:["Cakes and snacks with photos and prices. Customers tap Order to message the shop.","Open the bakery site"],"cafe-menu":["A menu customers open by scanning a code at the table.","Open the café menu"],salon:["Every service and price, photos of your work, and an easy way to book.","Open the salon site"],tuition:["Classes, timings and fees, so parents can find what they need before they call.","Open the tuition site"]};
+const $=s=>document.querySelector(s),W=$('.wide img'),P=$('.ph img');
+async function show(k){document.querySelectorAll('.pill button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==k));$('#say').textContent=T[k][0];$('#open').textContent=T[k][1];$('#open').href=$('.wide').href=k+'.html';
+const w='img/screen-'+k+'-wide.jpg',p='img/screen-'+k+'-phone.jpg';if(W.getAttribute('src')==w)return;show.k=k;$('#stage').classList.add('swap');await Promise.all([w,p].map(s=>{const i=new Image;i.src=s;return i.decode().catch(()=>{})}).concat(new Promise(r=>setTimeout(r,200))));if(show.k!=k)return;W.src=w;P.src=p;$('#stage').classList.remove('swap')}
+$('.pill').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.p)};show('bakery');
+</script></body></html>

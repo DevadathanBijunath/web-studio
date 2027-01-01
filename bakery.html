@@ -1,42 +1,18 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mazha Bakes (sample)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chango&family=Pacifico&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--pista:#dcebc8;--cherry:#8f1237;--choc:#3b1d14}
-*{box-sizing:border-box;margin:0}body{background:var(--pista);color:var(--choc);font:400 17px/1.5 Outfit,"Segoe UI",sans-serif}
-.note{background:var(--choc);color:#fff;text-align:center;font-size:14px;padding:8px}.note a{color:#fff}
-:focus-visible{outline:3px solid var(--choc);outline-offset:3px}
-.in{max-width:980px;margin:auto;padding:0 20px}
-h1{font:400 clamp(44px,12vw,104px)/.95 Chango,Impact,sans-serif;color:var(--cherry);padding:30px 0 10px}
-.hero{display:grid;gap:20px}.stage{text-align:center}.stage svg{width:100%;max-width:440px}
-fieldset{border:0;padding:0;margin:0 0 20px}legend,.lab{font-weight:600;margin-bottom:8px;display:block;padding:0}
-.opt{display:flex;flex-wrap:wrap;gap:8px}.opt label{cursor:pointer}.opt input{position:absolute;opacity:0}
-.opt span{display:block;padding:11px 16px;border-radius:8px;background:#fff}.opt input:checked+span{background:var(--cherry);color:#fff}.opt input:focus-visible+span{outline:3px solid var(--choc);outline-offset:2px}
-#msg{width:100%;font:inherit;padding:13px;border:2px solid var(--cherry);border-radius:8px;background:#fff;color:var(--choc)}
-.go{display:flex;justify-content:space-between;align-items:center;gap:14px}.go strong{font-size:34px}
-.btn{background:var(--cherry);color:#fff;text-decoration:none;font-weight:600;padding:15px 20px;border-radius:8px}
-.list{background:var(--cherry);color:#fff;margin-top:56px;padding:48px 0}h2{font:400 34px/1.1 Chango,Impact,sans-serif;margin-bottom:16px}
-.list ul{padding:0;list-style:none;display:grid;gap:0 48px}.list li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #ffffff4d}
-.visit{padding:48px 0}
-@media(min-width:780px){.hero{grid-template-columns:1fr 1fr;align-items:center}.list ul{grid-template-columns:1fr 1fr}}
-</style></head><body><p class="note">Sample site. The shop, cakes and prices are made up. <a href="index.html">See more examples</a></p>
-<div class="in"><h1>Mazha Bakes</h1><p>Fresh cakes, made to order. Design yours and send it on WhatsApp.</p>
-<div class="hero"><div class="stage"><svg viewBox="0 0 440 330" role="img" aria-label="Your cake"><ellipse cx="220" cy="296" rx="190" ry="20" fill="#8f1237"/><g id="cake"><path id="body" d="M70 120v140q0 34 150 34t150-34V120z"/><path id="stripe" d="M70 196q0 30 150 30t150-30v16q0 30-150 30T70 212z"/><path id="ice" d="M70 118q0-46 150-46t150 46v34q-14 34-30 4-16 46-34 8-18 32-36 6-17 44-36 4-18 34-36-2-17 42-35-4-18 30-34-8-16 30-45-8z"/><g id="ch"></g><text id="tx" x="220" y="128" text-anchor="middle" font-family="Pacifico,cursive" font-size="34"></text></g></svg></div>
-<form id="f"><fieldset><legend>Flavour</legend><div class="opt" id="fl"></div></fieldset><fieldset><legend>Size</legend><div class="opt" id="sz"></div></fieldset>
-<label class="lab" for="msg">Words on the cake</label><input id="msg" maxlength="18" value="Happy birthday" autocomplete="off"><div class="go" style="margin-top:22px"><strong id="pr" aria-live="polite"></strong><a class="btn" id="wa" target="_blank" rel="noopener">Order on WhatsApp</a></div></form></div></div>
-<section class="list"><div class="in"><h2>Also fresh today</h2><ul><li>Egg puff <b>₹30</b></li><li>Cream bun <b>₹35</b></li><li>Plum cake, 500 g <b>₹280</b></li><li>Banana chips, 250 g <b>₹120</b></li><li>Brownie <b>₹70</b></li><li>Milk bread <b>₹50</b></li></ul></div></section>
-<section class="visit in"><h2>Visit us</h2><p>Your street, your town<br>Every day, 8 am to 9 pm</p></section>
-<script>
-// Change flavours, prices per kg and the WhatsApp number here.
-const PHONE="",F={"Black forest":[700,"#5a2a1b","#fff","#fff","#8f1237"],"Red velvet":[850,"#a3142c","#fff6ea","#fff6ea","#a3142c"],"Mango":[750,"#f2b233","#ffdc62","#fff3c4","#7a3b00"],"Chocolate":[800,"#6b3420","#3b1d14","#8a4a30","#fff"]},S={"500 g":.5,"1 kg":1,"2 kg":2};
-const $=i=>document.getElementById(i),mk=(id,n,o,d)=>$(id).innerHTML=Object.keys(o).map(k=>`<label><input type="radio" name="${n}" value="${k}" ${k==d?'checked':''}><span>${k}</span></label>`).join('');
-mk('fl','a',F,'Black forest');mk('sz','b',S,'1 kg');
-$('ch').innerHTML=[[110,92],[165,80],[220,76],[275,80],[330,92]].map(([x,y])=>`<circle cx="${x}" cy="${y-6}" r="12" fill="#d0103e"/><path d="M${x} ${y-16}q3-14 13-17" fill="none" stroke="#3b6b21" stroke-width="3"/>`).join('');
-function up(){const a=document.querySelector('[name=a]:checked').value,b=document.querySelector('[name=b]:checked').value,c=F[a],m=$('msg').value,p=c[0]*S[b];
-$('body').style.fill=c[1];$('ice').style.fill=c[2];$('stripe').style.fill=c[3];$('tx').style.fill=c[4];$('tx').textContent=m;$('tx').setAttribute('font-size',m.length>13?27:34);
-const s={"500 g":.78,"1 kg":.9,"2 kg":1}[b];$('cake').setAttribute('transform',`translate(${220*(1-s)} ${294*(1-s)}) scale(${s})`);$('pr').textContent='₹'+p.toLocaleString('en-IN');
-$('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(`Hi, I would like a ${b} ${a} cake (₹${p}).`+(m?`\nWords on the cake: ${m}`:''))}
-$('f').oninput=up;$('f').onsubmit=e=>e.preventDefault();up();
-</script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mazha Bakes (example site)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="shop.css">
+<style>:root{--font:Figtree;--ink:#2a1a16;--soft:#6f5c55;--main:#8a1c34;--line:#eadfd9;--tint:#f7ece8}
+.hero{display:grid}.hero img{height:min(74vw,420px)}.hero div{padding:34px 20px 8px}.hero p{font-size:19px;margin:14px 0 22px;max-width:28em}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px}.g img{aspect-ratio:1;border-radius:6px;margin-bottom:12px}.g .price{margin:3px 0 10px}.g .btn{padding:12px 16px;background:none;color:var(--main);box-shadow:inset 0 0 0 1.5px var(--main)}
+.two{display:grid;gap:30px}.two img{border-radius:6px;height:300px}.two li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}.two ul{list-style:none;padding:0}
+@media(min-width:760px){.hero{grid-template-columns:1fr 1.15fr;align-items:center;min-height:520px}.hero img{order:2;height:100%;max-height:600px}.hero div{padding:40px 50px 40px max(20px,calc((100vw - 1080px)/2))}.g{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1fr 1fr;gap:56px;align-items:center}.two img{height:420px}}</style></head><body><p class="ex">Example site. The business, prices and details are made up. <a href="./">Back to all examples</a></p>
+<header class="hd"><div class="w"><b>Mazha Bakes</b><nav><a href="#cakes">Cakes</a><a href="#snacks">Snacks</a><a href="#visit">Visit us</a></nav><button class="btn" data-wa="">WhatsApp us</button></div></header>
+<div class="hero"><img src="img/cake-hero.jpg" alt="Chocolate cake with cherries on top"><div><h1>Cakes for birthdays, weddings and Sundays</h1><p>Order a day ahead and collect it from our shop in town, or ask us to deliver nearby.</p><a class="btn" href="#cakes">See cakes and prices</a></div></div>
+<section id="cakes"><div class="w"><h2>Popular cakes</h2><div class="g">
+<div><img src="img/black-forest.jpg" alt="Black forest cake"><h3>Black forest</h3><p class="price">₹700 a kg</p><button class="btn" data-wa="Hi, I would like to order a Black forest cake.">Order</button></div>
+<div><img src="img/red-velvet.jpg" alt="Red velvet cake"><h3>Red velvet</h3><p class="price">₹850 a kg</p><button class="btn" data-wa="Hi, I would like to order a Red velvet cake.">Order</button></div>
+<div><img src="img/truffle.jpg" alt="Chocolate truffle cake"><h3>Chocolate truffle</h3><p class="price">₹800 a kg</p><button class="btn" data-wa="Hi, I would like to order a Chocolate truffle cake.">Order</button></div>
+<div><img src="img/pastries.jpg" alt="Tea cakes on the counter"><h3>Tea cake</h3><p class="price">₹320 each</p><button class="btn" data-wa="Hi, I would like to order a Tea cake.">Order</button></div></div></div></section>
+<section id="snacks" style="padding-top:0"><div class="w two"><img src="img/samosa.jpg" alt="Samosas with chutney"><div><h2>Fresh every evening</h2><ul><li>Samosa <span class="price">₹15</span></li><li>Egg puff <span class="price">₹25</span></li><li>Chicken cutlet <span class="price">₹30</span></li><li>Cream bun <span class="price">₹30</span></li><li>Milk bread <span class="price">₹50</span></li></ul></div></div></section>
+<section class="info" id="visit"><div class="w"><div><h2>Visit us</h2><dl><dt>Address</dt><dd>Your street, your town</dd><dt>Open</dt><dd>Every day, 8 am to 9 pm</dd><dt>Phone</dt><dd>Your number</dd></dl></div><img src="img/counter.jpg" alt="Pastries in the display counter" style="height:260px;border-radius:6px"></div></section>
+<footer class="ft"><div class="w">Mazha Bakes</div></footer><script src="shop.js"></script></body></html>

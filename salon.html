@@ -1,33 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mudi Salon (sample)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--lilac:#cdb8ff;--ink:#260d47;--hot:#ff4b2e}
-*{box-sizing:border-box;margin:0}body{background:var(--lilac);color:var(--ink);font:400 17px/1.5 Figtree,"Segoe UI",sans-serif;padding-bottom:110px}
-.note{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px}.note a{color:#fff}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-.hero{position:relative;overflow:hidden;min-height:min(560px,76svh);display:flex;align-items:flex-end}
-.hero svg{position:absolute;inset:0;width:100%;height:100%}.in{max-width:760px;margin:auto;padding:0 20px;width:100%;position:relative}
-h1{font:800 clamp(70px,22vw,190px)/.8 Syne,sans-serif;letter-spacing:-.05em;color:#fff}.hero p{font-size:20px;font-weight:600;padding:12px 16px;margin:22px 0 34px;color:#fff;background:var(--ink);width:fit-content;border-radius:8px}
-h2{font:800 34px/1.1 Syne,sans-serif;margin:44px 0 10px}
-.s{display:grid;grid-template-columns:26px 1fr auto;gap:14px;align-items:center;padding:15px 0;border-bottom:2px solid #260d4726;cursor:pointer}
-.s input{width:24px;height:24px;accent-color:var(--hot)}.s b{display:block;font-size:18px;font-weight:600}.s i{font-style:normal;font-weight:600}
-.days{display:flex;gap:8px;overflow-x:auto;padding:4px}.days label{cursor:pointer}.days input{position:absolute;opacity:0}.days span{display:block;white-space:nowrap;background:#fff;border-radius:8px;padding:12px 16px}.days input:checked+span{background:var(--ink);color:#fff}.days input:focus-visible+span{outline:3px solid var(--hot)}
-.bar{position:fixed;inset:auto 0 0;background:var(--ink);color:#fff;padding:13px 0 max(13px,env(safe-area-inset-bottom))}.bar .in{display:flex;justify-content:space-between;align-items:center;gap:12px}.bar strong{font-size:22px;display:block;line-height:1.2}
-.btn{background:var(--hot);color:var(--ink);font-weight:600;text-decoration:none;padding:14px 18px;border-radius:8px;white-space:nowrap}.btn[aria-disabled=true]{background:#6c5691;color:#fff}
-</style></head><body><p class="note">Sample site. The salon, services and prices are made up. <a href="index.html">See more examples</a></p>
-<div class="hero"><svg viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="hair"><rect width="800" height="560" fill="#ff4b2e"/></svg><div class="in"><h1>Mudi</h1><p>Hair, skin and bridal. Open every day, 9 am to 9 pm</p></div></div>
-<main class="in"><h2>Pick your services</h2><div id="list"></div><h2>Pick a day</h2><div class="days" id="days"></div><h2>Visit us</h2><p>Your street, your town</p></main>
-<div class="bar" aria-live="polite"><div class="in"><div><strong id="t"></strong><span id="n"></span></div><a class="btn" id="wa" target="_blank" rel="noopener">Book on WhatsApp</a></div></div>
-<script>
-// Change services (name, note, price, minutes) and the WhatsApp number here.
-const PHONE="",S=[["Haircut","Wash and blow-dry included",350,45],["Beard trim","Shape and finish",150,20],["Hair colour","Full length, from",1200,90],["Keratin treatment","Smooth for months, from",3500,180],["Facial","Clean-up and massage",800,60],["Bridal make-up trial","With hairstyling",2500,120]];
-const $=i=>document.getElementById(i);let h='';for(let i=0;i<15;i++){const x=i*44-60;h+=`<path d="M${x+190} -20C${x+40} 120 ${x+330} 250 ${x+150} 390S${x+210} 540 ${x+120} 600" fill="none" stroke="${i%4==2?'#cdb8ff':i%2?'#3a1766':'#260d47'}" stroke-width="${i%4==2?12:34}"/>`}$('hair').innerHTML+=h;
-$('list').innerHTML=S.map((s,i)=>`<label class="s"><input type="checkbox" value="${i}"><span><b>${s[0]}</b>${s[1]}</span><i>₹${s[2].toLocaleString('en-IN')}</i></label>`).join('');
-$('days').innerHTML=[0,1,2,3,4,5].map(d=>{const x=new Date(Date.now()+d*864e5),l=d==0?'Today':d==1?'Tomorrow':x.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});return `<label><input type="radio" name="d" value="${x.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'})}" ${d==1?'checked':''}><span>${l}</span></label>`}).join('');
-function up(){const c=[...document.querySelectorAll('.s input:checked')].map(e=>S[e.value]),p=c.reduce((a,s)=>a+s[2],0),m=c.reduce((a,s)=>a+s[3],0),d=document.querySelector('[name=d]:checked').value,w=$('wa');
-$('t').textContent=c.length?'₹'+p.toLocaleString('en-IN'):'Nothing picked yet';$('n').textContent=c.length?'About '+(m>=60?Math.floor(m/60)+' hr ':'')+(m%60?m%60+' min':''):'Tick a service above';w.setAttribute('aria-disabled',!c.length);
-if(c.length)w.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(`Hi, I would like to book for ${d}:\n${c.map(s=>s[0]).join('\n')}`);else w.removeAttribute('href')}
-document.querySelector('main').onchange=up;up();
-</script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mudi Family Salon (example site)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="shop.css">
+<style>:root{--font:Jost;--ink:#231b1d;--soft:#6e6064;--main:#6d2233;--line:#e8dfe1;--tint:#f5eff0;--r:2px}body{font-size:18px}h1,h2{font-weight:500}
+.hero img{height:min(62vw,540px);object-position:50% 60%}.hero .w{padding-top:30px;display:grid;gap:18px}.hero p{font-size:20px;max-width:30em}
+.p{display:grid;gap:36px}.p ul{list-style:none;padding:0}.p li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}.p h3{font-size:20px;padding-bottom:6px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pics img{height:240px}.pics img:first-child{grid-column:1/-1;height:280px}
+@media(min-width:760px){.hero .w{grid-template-columns:1.2fr 1fr;align-items:end;padding-top:40px}.p{grid-template-columns:repeat(3,1fr);gap:48px}.pics{grid-template-columns:1.3fr 1fr 1fr}.pics img,.pics img:first-child{grid-column:auto;height:400px}}</style></head><body><p class="ex">Example site. The business, prices and details are made up. <a href="./">Back to all examples</a></p>
+<header class="hd"><div class="w"><b style="font-weight:600">Mudi Family Salon</b><nav><a href="#prices">Services and prices</a><a href="#photos">Photos</a><a href="#visit">Visit us</a></nav><button class="btn" data-wa="Hi, I would like to book an appointment.">Book</button></div></header>
+<div class="hero"><img src="img/salon.jpg" alt="Salon chairs and mirrors"><div class="w"><h1>Hair, skin and bridal, for the whole family</h1><div><p>Walk in any day, or book a time on WhatsApp so you don't have to wait.</p></div></div></div>
+<section id="prices"><div class="w"><h2>Services and prices</h2><div class="p"><div><h3>Hair</h3><ul><li>Women's haircut <span class="price">₹350</span></li><li>Men's haircut <span class="price">₹200</span></li><li>Kids' haircut <span class="price">₹150</span></li><li>Hair colour <span class="price">from ₹1,200</span></li><li>Keratin <span class="price">from ₹3,500</span></li></ul></div><div><h3>Skin and beard</h3><ul><li>Clean-up <span class="price">₹500</span></li><li>Facial <span class="price">from ₹800</span></li><li>Threading <span class="price">₹50</span></li><li>Beard trim <span class="price">₹120</span></li><li>Shave <span class="price">₹100</span></li></ul></div><div><h3>Bridal</h3><ul><li>Bridal make-up <span class="price">from ₹12,000</span></li><li>Trial <span class="price">₹2,500</span></li><li>Mehndi, both hands <span class="price">₹2,000</span></li><li>Saree draping <span class="price">₹800</span></li></ul></div></div></div></section>
+<section id="photos" style="padding-top:0"><div class="w"><h2>Our work</h2><div class="pics"><img src="img/hair.jpg" alt="A stylist working on a customer's hair"><img src="img/mehndi.jpg" alt="Bridal mehndi with bangles"><img src="img/beard.jpg" alt="Beard trim with scissors"></div></div></section>
+<section class="info" id="visit"><div class="w"><div><h2>Visit us</h2><dl><dt>Address</dt><dd>Your street, your town</dd><dt>Open</dt><dd>Every day, 9 am to 9 pm</dd><dt>Phone</dt><dd>Your number</dd></dl></div><div><h2>Book a time</h2><p style="margin-bottom:18px">Tell us the service and the time you'd like.</p><button class="btn" data-wa="Hi, I would like to book an appointment.">Book on WhatsApp</button></div></div></section>
+<footer class="ft"><div class="w">Mudi Family Salon</div></footer><script src="shop.js"></script></body></html>
